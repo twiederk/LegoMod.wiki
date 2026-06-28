@@ -1,3 +1,5 @@
 [NeoForge Modding Tutorial](https://www.youtube.com/playlist?list=PLKGarocXCE1FMoAF23TXkprPCuKmAdcTg)
 
+[Build Real NeoForge Mods.](https://courses.kaupenjoe.net/p/modding-by-kaupenjoe-neoforge-modding-for-minecraft-26-x?coupon_code=SUMMER26)
+
 [Minecraft Forge - Getting Started](https://docs.minecraftforge.net/en/latest/gettingstarted/)
