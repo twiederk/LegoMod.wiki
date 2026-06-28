@@ -4,4 +4,6 @@
 
 [NeoForged Homepage](https://neoforged.net/)
 
+[NeoForge Mod Generator](https://neoforged.net/mod-generator/)
+
 [Minecraft Forge - Getting Started](https://docs.minecraftforge.net/en/latest/gettingstarted/)
