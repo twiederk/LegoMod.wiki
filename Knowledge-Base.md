@@ -1,0 +1,1 @@
+[Minecraft Forge - Getting Started](https://docs.minecraftforge.net/en/latest/gettingstarted/)
