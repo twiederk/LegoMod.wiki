@@ -1,9 +1,9 @@
-[NeoForge Modding Tutorial](https://www.youtube.com/playlist?list=PLKGarocXCE1FMoAF23TXkprPCuKmAdcTg)
+# Links
+* [NeoForge Modding Tutorial](https://www.youtube.com/playlist?list=PLKGarocXCE1FMoAF23TXkprPCuKmAdcTg)
+* [Build Real NeoForge Mods.](https://courses.kaupenjoe.net/p/modding-by-kaupenjoe-neoforge-modding-for-minecraft-26-x?coupon_code=SUMMER26)
+* [NeoForged Homepage](https://neoforged.net/)
+* [NeoForge Mod Generator](https://neoforged.net/mod-generator/)
+* [Minecraft Forge - Getting Started](https://docs.minecraftforge.net/en/latest/gettingstarted/)
 
-[Build Real NeoForge Mods.](https://courses.kaupenjoe.net/p/modding-by-kaupenjoe-neoforge-modding-for-minecraft-26-x?coupon_code=SUMMER26)
-
-[NeoForged Homepage](https://neoforged.net/)
-
-[NeoForge Mod Generator](https://neoforged.net/mod-generator/)
-
-[Minecraft Forge - Getting Started](https://docs.minecraftforge.net/en/latest/gettingstarted/)
+# Commands
+`/give @s examplemod:shelter`
