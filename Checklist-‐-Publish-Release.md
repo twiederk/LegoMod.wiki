@@ -4,7 +4,7 @@
 * checkout and pull main branch
 * create jar file `gradle build`
 * smoke test created artifact in Launcher
-* create new [release in GitHub](https://github.com/twiederk/PirateGame/releases)
+* create new [release in GitHub](https://github.com/twiederk/LegoMod/releases)
   * create tag
   * add description to release
   * upload artifact
