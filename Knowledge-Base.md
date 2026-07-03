@@ -1,6 +1,7 @@
 # Links
 ## NeoForge
 * [NeoForge Modding Tutorial](https://www.youtube.com/playlist?list=PLKGarocXCE1FMoAF23TXkprPCuKmAdcTg)
+* [GitHub: NeoForge-Tutorial-26.X](https://github.com/Tutorials-By-Kaupenjoe/NeoForge-Tutorial-26.X)
 * [Build Real NeoForge Mods. Courses](https://courses.kaupenjoe.net/p/modding-by-kaupenjoe-neoforge-modding-for-minecraft-26-x?coupon_code=SUMMER26)
 * [NeoForged Homepage](https://neoforged.net/)
 * [NeoForge Mod Generator](https://neoforged.net/mod-generator/)
