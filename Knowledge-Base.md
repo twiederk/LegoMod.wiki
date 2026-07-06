@@ -1,9 +1,20 @@
 # NeoForge
 ## Create new item
-* Create class in item.custom package which extends Item
-* Create construtor
-* Override useOn or different method
-  * Implement logic in this method
+1. Create new class in `item.custom` package which extends `Item`
+   - Create construtor
+   - Override useOn or different method and implement logic in this method
+
+1. In `Moditems` add item as `public static final` and register it.
+
+1. In `ModCreativeModeTabs` add item
+
+1. In `ModModelProvider` add item
+
+1. In `en_us.json` and `de_de.json` add text
+
+1. In `textures/item folder` add texture file (png)
+
+1. Run data gen `runData`
 
 
 ## Links
