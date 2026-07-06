@@ -1,9 +1,6 @@
 # New
 
 # Now
-* Shelter Item erstellen
-  * Texture: Graues Schild mit rotem Punkt in der Mitte
-  * Properties: Unverwundbarkeit wenn in der Off-Hand getragen
 * Skulltier Mob
   * Kopf von Warden, kann fliegen, schießt mit Laser
 * Launcher erstellen in den der Mod (jar-Datei) eingespielt werden kann
