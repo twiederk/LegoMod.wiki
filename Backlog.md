@@ -1,4 +1,6 @@
 # New
+* Add recipe for metal detector
+* Add different detector (copper, diamond)
 
 # Now
 * Skulltier Mob
