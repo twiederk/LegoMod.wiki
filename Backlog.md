@@ -2,6 +2,7 @@
 
 
 # Now
+* Add different detector (copper, diamond)
 * Shelter Item erstellen
   * Texture: Graues Schild mit rotem Punkt in der Mitte
   * Properties: Unverwundbarkeit wenn in der Off-Hand getragen
