@@ -1,6 +1,10 @@
 # New
 * Set proper uid in ops.json
 * Context controller with USB cable
+* server.properties and ops.json in Gut
+* saved game copy to server
+
+
 
 # Now
 * Add different detector (copper, diamond)
