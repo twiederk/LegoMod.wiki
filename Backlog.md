@@ -3,6 +3,9 @@
 
 
 # Now
+* Eis als Food hinzufügen
+* Waffel hinzufügen
+  * Essen mit der Eiskugel gibt 5 Hungerkeulen
 * Add different detector (copper, diamond)
 * Shelter Item erstellen
   * Texture: Graues Schild mit rotem Punkt in der Mitte
