@@ -2,9 +2,9 @@
 ## Create new item
 1. Create new class in `item.custom` package which extends `Item`
    - Create construtor
-   - Override useOn or different method and implement logic in this method
+   - Override `useOn` or different method and implement logic in this method
 
-1. In `Moditems` add item as `public static final` and register it.
+1. In `ModItems` add item as `public static final` and register it.
 
 1. In `ModCreativeModeTabs` add item
 
@@ -15,6 +15,18 @@
 1. In `textures/item folder` add texture file (png)
 
 1. Run data gen `runData`
+
+## Create new block
+1. Create new class in `block.custom` package which extends `Block`
+   - Create construtor
+   - Override `useWithoutItem`, `stepOn` or different method and implement logic in this method
+
+1. In `ModBlocks` add item as `public static final` and register it.
+
+1. In `ModCreativeModeTabs` add block
+
+1. In `ModBlockLootTableProvider` in `generate` add `dropSelf`
+
 
 
 ## Links
