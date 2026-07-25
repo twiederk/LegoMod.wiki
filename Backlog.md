@@ -7,6 +7,8 @@
   * Essen gib 4 Hungerkeulen
 * Waffel hinzufügen
   * Essen mit der Eiskugel gibt 5 Hungerkeulen
+* Feigen hinzufügen
+  * Essen bringt 1 Hungerkeule
 * Add different detector (copper, diamond)
 * Shelter Item erstellen
   * Texture: Graues Schild mit rotem Punkt in der Mitte
