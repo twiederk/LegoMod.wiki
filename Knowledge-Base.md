@@ -27,6 +27,15 @@
 
 1. In `ModBlockLootTableProvider` in `generate` add `dropSelf`
 
+1. In `ModBlockTagsProvider` in `addTags` add the proper tags
+
+1. In `ModModelProvider` in `registerModels`
+
+1. In `en_us.json` and `de_de.json` add text
+
+1. In `textures/item folder` add texture file (png)
+
+1. Run data gen `runData`
 
 
 ## Links
