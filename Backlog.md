@@ -4,6 +4,7 @@
 
 # Now
 * Eis als Food hinzufügen
+  * Essen gib 4 Hungerkeulen
 * Waffel hinzufügen
   * Essen mit der Eiskugel gibt 5 Hungerkeulen
 * Add different detector (copper, diamond)
