@@ -41,6 +41,18 @@
 ## Create new food
 1. Add `FoodProperties` and `Consumable` to `ModFoods`
 
+1. In `ModItems` add food as `public static final` and register it, using `FoodProperties` and `Consumable` as parameters
+
+1. In `ModCreativeModeTabs` add food/item
+
+1. In `ModModelProvider` in `registerModels`
+
+1. In `en_us.json` and `de_de.json` add text
+
+1. In `textures/item folder` add texture file (png)
+
+1. Run data gen `runData`
+
 
 ## Links
 * [NeoForge Modding Tutorial](https://www.youtube.com/playlist?list=PLKGarocXCE1FMoAF23TXkprPCuKmAdcTg)
