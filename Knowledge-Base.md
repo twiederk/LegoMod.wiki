@@ -38,6 +38,10 @@
 1. Run data gen `runData`
 
 
+## Create new food
+1. Add `FoodProperties` and `Consumable` to `ModFoods`
+
+
 ## Links
 * [NeoForge Modding Tutorial](https://www.youtube.com/playlist?list=PLKGarocXCE1FMoAF23TXkprPCuKmAdcTg)
 * [GitHub: NeoForge-Tutorial-26.X](https://github.com/Tutorials-By-Kaupenjoe/NeoForge-Tutorial-26.X)
