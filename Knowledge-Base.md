@@ -54,6 +54,22 @@
 1. Run data gen `runData`
 
 
+## Create new fuel
+1. In `ModItems`  item/fuel as `public static final` and register it.
+
+1. In `ModDataMapProvider` add fuel int `gather` method.
+
+1. In `ModCreativeModeTabs` add fuel
+
+1. In `ModModelProvider` in `registerModels`
+
+1. In `en_us.json` and `de_de.json` add text
+
+1. In `textures/item folder` add texture file (png)
+
+1. Run data gen `runData`
+
+
 ## Links
 * [NeoForge Modding Tutorial](https://www.youtube.com/playlist?list=PLKGarocXCE1FMoAF23TXkprPCuKmAdcTg)
 * [GitHub: NeoForge-Tutorial-26.X](https://github.com/Tutorials-By-Kaupenjoe/NeoForge-Tutorial-26.X)
